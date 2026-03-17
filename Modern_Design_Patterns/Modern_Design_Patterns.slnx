@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Modern_Design_Patterns.vcxproj" Id="3887fcea-32f2-42f6-80bf-7130494d7791" />
+</Solution>
